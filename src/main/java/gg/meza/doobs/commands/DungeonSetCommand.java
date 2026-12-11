@@ -53,8 +53,8 @@ public class DungeonSetCommand {
         //? >= 26.3 {
         CommandSourceStack s = new CommandSourceStack(null, context.getSource().getPosition(), context.getSource().getRotation(), null, PermissionSet.NO_PERMISSIONS, (MinecraftServer) null, null);
         //? } else {
-        /*CommandSourceStack s = new CommandSourceStack(null, context.getSource().getPosition(), context.getSource().getRotation(), null, perm -> false, null, null, null, null);*/
-        //? }
+        /*CommandSourceStack s = new CommandSourceStack(null, context.getSource().getPosition(), context.getSource().getRotation(), null, perm -> false, null, null, null, null);
+        *///? }
 
         return context.getArgument(name, WorldCoordinates.class).getBlockPos(s);
     }
